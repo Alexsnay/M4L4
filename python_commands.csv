@@ -1,0 +1,123 @@
+category,command,description
+Python,print(),Вывод текста или значений в консоль
+Python,input(),Ввод данных с клавиатуры
+Python,len(),Возвращает длину объекта (строки/списка и т.д.)
+Python,type(),Возвращает тип объекта
+Python,str(),Преобразует объект в строку
+Python,int(),Преобразует объект в целое число
+Python,float(),Преобразует объект в число с плавающей точкой
+Python,list(),Создает список или преобразует в список
+Python,dict(),Создает словарь
+Python,range(),Генерирует последовательность чисел
+Python,enumerate(),Возвращает индекс и значение элементов
+Python,zip(),Объединяет элементы нескольких последовательностей
+Python,open(),Открывает файл для чтения/записи
+Python,.append(),Добавляет элемент в конец списка
+Python,.extend(),Расширяет список элементами другого списка
+Python,.split(),Разделяет строку на список подстрок
+Python,.join(),Объединяет элементы списка в строку
+Python,.replace(),Заменяет подстроку в строке
+Python,.strip(),Удаляет пробелы в начале и конце строки
+Python,.upper(),Преобразует строку в верхний регистр
+Python,.lower(),Преобразует строку в нижний регистр
+Python,def,Определение функции
+Python,class,Определение класса
+Python,import,Импорт модуля или библиотеки
+Python,try/except,Обработка исключений
+Python,if/elif/else,Условный оператор
+Python,for,Цикл for для итерации
+Python,while,Цикл while с условием
+Python,break,Прерывает выполнение цикла
+Python,continue,Переходит к следующей итерации цикла
+Python,return,Возвращает значение из функции
+Python,lambda,Создание анонимной функции
+Python,map(),Применяет функцию ко всем элементам
+Python,filter(),Фильтрует элементы по условию
+Python,sorted(),Возвращает отсортированный список
+Python,sum(),Суммирует элементы
+Python,min(),Возвращает минимальный элемент
+Python,max(),Возвращает максимальный элемент
+Python,abs(),Возвращает абсолютное значение
+Python,round(),Округляет число
+Python,isinstance(),Проверяет принадлежность к типу
+Python,hasattr(),Проверяет наличие атрибута у объекта
+SQLite3,import sqlite3,Импорт библиотеки SQLite3
+SQLite3,sqlite3.connect("db.db"),Подключение к базе данных
+SQLite3,cursor.execute("SQL"),Выполнение SQL запроса
+SQLite3,cursor.fetchall(),Получение всех результатов запроса
+SQLite3,cursor.fetchone(),Получение одной строки результата
+SQLite3,cursor.fetchmany(5),Получение нескольких строк
+SQLite3,connection.commit(),Сохранение изменений в БД
+SQLite3,connection.close(),Закрытие соединения с БД
+SQLite3,cursor.executemany(),Выполнение запроса с несколькими значениями
+SQLite3,cursor.lastrowid,ID последней вставленной записи
+SQLite3,cursor.rowcount,Количество измененных строк
+SQLite3,CREATE TABLE,Создание таблицы в БД
+SQLite3,INSERT INTO,Добавление данных в таблицу
+SQLite3,SELECT,Выборка данных из таблицы
+SQLite3,UPDATE,Обновление данных в таблице
+SQLite3,DELETE,Удаление данных из таблицы
+SQLite3,WHERE,Условие для фильтрации данных
+SQLite3,ORDER BY,Сортировка результатов
+SQLite3,GROUP BY,Группировка данных
+SQLite3,JOIN,Объединение таблиц
+SQLite3,PRIMARY KEY,Первичный ключ таблицы
+SQLite3,FOREIGN KEY,Внешний ключ для связей
+SQLite3,AUTOINCREMENT,Автоматическое увеличение значения
+SQLite3,UNIQUE,Уникальное значение поля
+SQLite3,NOT NULL,Поле не может быть пустым
+SQLite3,DEFAULT,Значение по умолчанию
+SQLite3,LIKE,Поиск по шаблону
+SQLite3,IN,Проверка вхождения в список
+SQLite3,BETWEEN,Проверка нахождения в диапазоне
+SQLite3,COUNT(),Подсчет количества строк
+SQLite3,SUM(),Сумма значений
+SQLite3,AVG(),Среднее значение
+SQLite3,MAX(),Максимальное значение
+SQLite3,MIN(),Минимальное значение
+SQLite3,BEGIN TRANSACTION,Начало транзакции
+SQLite3,COMMIT,Подтверждение транзакции
+SQLite3,ROLLBACK,Откат транзакции
+TelegramAPI,pip install python-telegram-bot,Установка библиотеки
+TelegramAPI,from telegram.ext import *,Импорт основных компонентов
+TelegramAPI,Application.builder().token("TOKEN").build(),Создание приложения бота
+TelegramAPI,CommandHandler("start", callback)/Обработчик команды /start
+TelegramAPI,MessageHandler(filters.TEXT, callback)/Обработчик текстовых сообщений
+TelegramAPI,CallbackQueryHandler(callback),Обработчик нажатий на кнопки
+TelegramAPI,ConversationHandler(),Управление диалогом с пользователем
+TelegramAPI,filters.COMMAND,Фильтр команд
+TelegramAPI,filters.TEXT,Фильтр текстовых сообщений
+TelegramAPI,filters.PHOTO,Фильтр фотографий
+TelegramAPI,filters.Document.ALL,Фильтр документов
+TelegramAPI,context.bot.send_message(),Отправка сообщения
+TelegramAPI,update.message.reply_text(),Ответ на сообщение
+TelegramAPI,update.message.reply_photo(),Отправка фото в ответ
+TelegramAPI,context.bot.send_photo(),Отправка фотографии
+TelegramAPI,context.bot.send_document(),Отправка документа
+TelegramAPI,InlineKeyboardButton(),Создание inline кнопки
+TelegramAPI,InlineKeyboardMarkup(),Создание клавиатуры с кнопками
+TelegramAPI,ReplyKeyboardMarkup(),Создание обычной клавиатуры
+TelegramAPI,KeyboardButton(),Создание кнопки клавиатуры
+TelegramAPI,ReplyKeyboardRemove(),Удаление клавиатуры
+TelegramAPI,CallbackContext,Контекст для передачи данных
+TelegramAPI,context.args,Аргументы команды
+TelegramAPI,context.user_data,Данные пользователя
+TelegramAPI,context.chat_data,Данные чата
+TelegramAPI,context.bot_data,Глобальные данные бота
+TelegramAPI,update.effective_user,Информация о пользователе
+TelegramAPI,update.effective_chat,Информация о чате
+TelegramAPI,update.callback_query,Данные callback запроса
+TelegramAPI,query.data,Данные из callback кнопки
+TelegramAPI,query.edit_message_text(),Редактирование сообщения
+TelegramAPI,query.answer(),Ответ на callback запрос
+TelegramAPI,application.add_handler(),Добавление обработчика
+TelegramAPI,application.run_polling(),Запуск бота в режиме polling
+TelegramAPI,application.run_webhook(),Запуск бота через webhook
+TelegramAPI,JobQueue(),Очередь задач для бота
+TelegramAPI,context.job_queue.run_once(),Запуск задачи один раз
+TelegramAPI,context.job_queue.run_repeating(),Запуск повторяющейся задачи
+TelegramAPI,ContextTypes.DEFAULT_TYPE,Тип контекста по умолчанию
+TelegramAPI,filters.ChatType.PRIVATE,Фильтр личных чатов
+TelegramAPI,filters.ChatType.GROUP,Фильтр групповых чатов
+TelegramAPI,ext.PicklePersistence(),Сохранение данных бота
+TelegramAPI,Application.builder().persistence().build(),Создание приложения с сохранением данных
